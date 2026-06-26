@@ -12,8 +12,8 @@ export default {
   // séparées par des virgules. Dépose les images dans public/photos/.
   // Pour aucune photo : welcomePhotos: [],
   welcomePhotos: [
-    "/photos/famille1.jpg",
-    "/photos/famille2.jpg",
+    "/photos/famille1.JPG",
+    "/photos/famille2.JPG",
   ],
   welcomeText: "Tirage au sort de l'ami invisible pour Noël 2026 ! 🎄",
 
@@ -28,8 +28,8 @@ export default {
   //   - emoji : affiché si aucune photo n'est donnée
   //   - photo : (optionnel) image affichée dans la case de la catégorie
   categories: [
-    { id: "parents", label: "Les vieux",  emoji: "🧑‍🦳", photo: "/photos/vieux.jpg" },
-    { id: "enfants", label: "Les djeuns", emoji: "🧒",   photo: "/photos/jeuns.jpg" },
+    { id: "parents", label: "Les vieux",  emoji: "🧑‍🦳", photo: "/photos/vieux.JPG" },
+    { id: "enfants", label: "Les djeuns", emoji: "🧒",   photo: "/photos/jeuns.JPG" },
   ],
 
   // --- Participants ---------------------------------------------------------
