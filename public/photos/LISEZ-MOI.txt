@@ -1,0 +1,24 @@
+Dépose ici tes photos (jpg, png…).
+
+PHOTOS D'ACCUEIL (plusieurs possibles)
+  Mets tes images ici (ex. famille1.jpg, famille2.jpg) puis, dans config.js :
+      welcomePhotos: [
+        "/photos/famille1.jpg",
+        "/photos/famille2.jpg",
+      ],
+
+PHOTO D'UNE CATÉGORIE (la case "vieux" / "djeuns")
+  Ajoute l'image ici (ex. vieux.jpg, jeuns.jpg) puis, dans config.js, sur la
+  ligne de la catégorie :
+      { id: "parents", label: "Les vieux", emoji: "🧑‍🦳", photo: "/photos/vieux.jpg" },
+
+PHOTO D'UNE PERSONNE (optionnel, petite photo ronde près du prénom)
+  Ajoute "nicolas.jpg" ici puis, sur la ligne de la personne :
+      { name: "Nicolás", category: "enfants", pin: "3344", photo: "/photos/nicolas.jpg" },
+
+RÈGLES
+  - Le chemin commence toujours par /photos/ (pas besoin d'écrire "public").
+  - Le nom doit correspondre EXACTEMENT au fichier (majuscules + .jpg / .png).
+  - Évite les espaces et accents dans les noms de fichiers.
+  - Si une image manque, l'appli l'ignore proprement (pas de plantage).
+  - Après chaque changement : relance le serveur (Ctrl + C puis npm start).
